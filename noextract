@@ -1,3 +1,37 @@
+
+# networkd
+NoExtract = *systemd-networkd* *org.freedesktop.network1*
+NoExtract = usr/bin/networkctl *completions/networkctl *_networkctl *man1/networkctl.1.gz
+NoExtract = etc/systemd/networkd.conf *man5/networkd.conf*
+NoExtract = usr/lib/systemd/network/*.network*
+
+# resolved and resolvectl
+NoExtract = *systemd-resolve* *resolvectl* *org.freedesktop.resolve1*
+NoExtract = etc/systemd/resolved.conf *man5/resolved.conf*
+
+# systemd-boot and UKI: DELETE this group if you use either
+NoExtract = usr/bin/bootctl *completions/bootctl *_bootctl *man1/bootctl.1.gz
+NoExtract = usr/lib/systemd/boot/efi/* usr/share/systemd/bootctl/*
+NoExtract = *systemd-bootctl* *systemd-boot-update* *systemd-bless-boot*
+
+# homed
+NoExtract = *systemd-homed* *systemd-homework* *org.freedesktop.home1* *homectl*
+
+# containers, VMs, portable services
+NoExtract = *systemd-nspawn* *systemd-vmspawn* *systemd-machined* *org.freedesktop.machine1*
+NoExtract = *machinectl* *systemd-portabled* *org.freedesktop.portable1* *portablectl*
+
+# remote logging
+NoExtract = *systemd-journal-remote* *systemd-journal-upload* *systemd-journal-gatewayd*
+NoExtract = usr/share/systemd/gatewayd/*
+
+# cloud metadata and image-based updates
+NoExtract = *systemd-imds* *io.systemd.imds* *40-imds.hwdb
+NoExtract = *systemd-sysupdate* *org.freedesktop.sysupdate1* *updatectl*
+
+
+
+
 NoExtract = usr/share/applications/assistant.desktop usr/share/applications/designer.desktop usr/share/applications/linguist.desktop usr/share/applications/qdbusviewer.desktop
 NoExtract = usr/lib/systemd/user/foot-server.* usr/bin/footclient
 NoExtract = usr/share/applications/foot*.desktop !usr/share/applications/foot.desktop
